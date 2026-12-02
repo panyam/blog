@@ -24,8 +24,8 @@ github.com/panyam/goutils v0.1.16 h1:02Wa85kyVEQfcFS5iI4kL9j6LhHqooIydBmH3Sw0gzY
 github.com/panyam/goutils v0.1.16/go.mod h1:MyqYmsQontfyecNECIJzUIuI2Lpv7b/tkUvomL9XUWE=
 github.com/panyam/s3gen v0.1.9 h1:ULWbaKWZPhV/K3g0Q2cgJw/T/OynhBnXunoO3S2ZKMA=
 github.com/panyam/s3gen v0.1.9/go.mod h1:vDg/g+sHZonvaxCIw80k2wR1zR5bQbJ7mlQ7rjK2He8=
-github.com/panyam/servicekit v0.2.7 h1:PSw/ZIsCQthaor3z8228ic6jRikWI1YTVylRTC2DaT8=
-github.com/panyam/servicekit v0.2.7/go.mod h1:gIuxEYteiAIc+MGgqWT38WFmQLwOKJmucgKcshRL7Sw=
+github.com/panyam/servicekit v0.2.8 h1:dO13cDHfyEvb7kKMwfbR+Dk3/9T/iBIzCr5JHS/JIi8=
+github.com/panyam/servicekit v0.2.8/go.mod h1:gIuxEYteiAIc+MGgqWT38WFmQLwOKJmucgKcshRL7Sw=
 github.com/panyam/templar v0.1.4 h1:tFmT5qgMuYyeIZVjXpQIjdd5QOERds4RPmZ+fShwoJw=
 github.com/panyam/templar v0.1.4/go.mod h1:1v0yBYf0XD78d3xbRHeiNuKvZFETjLN2hycUZa/32cU=
 github.com/pmezard/go-difflib v1.0.0 h1:4DBwDE0NGyQoBHbLQYPwSUPoCMWR5BEzIk/f1lZbAQM=
