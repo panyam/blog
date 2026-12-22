@@ -200,3 +200,4 @@ Procfile          text
 
 # Ignore files (like .npmignore or .gitignore)
 *.*ignore         text
+static/images/weemaps/part2/04_civ_screenshot.png allow-binary
